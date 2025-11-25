@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>台中熱門景點介紹</title>
+
+<style>
+    body {
+        font-family: "Noto Sans TC", sans-serif;
+        margin: 0;
+        background: #f4f4f4;
+        color: #333;
+    }
+
+    header {
+        background: linear-gradient(135deg, #5bbad5, #4e8ccf);
+        color: white;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1000px;
+        margin: 2rem auto;
+    }
+
+    /* --- CSS TABS --- */
+    .tabs {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .tabs label {
+        cursor: pointer;
+        padding: 1rem 1.5rem;
+        background: #ddd;
+        margin-right: 5px;
+        border-radius: 5px 5px 0 0;
+        transition: 0.3s;
+    }
+
+    .tabs label:hover {
+        background: #ccc;
+    }
+
+    input[type="radio"] {
+        display: none;
+    }
+
+    .tab-content {
+        width: 100%;
+        padding: 1.5rem;
+        background: white;
+        border-radius: 0 5px 5px 5px;
+        display: none;
+        line-height: 1.7;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    input:checked + label {
+        background: #5bbad5;
+        color: white;
+        font-weight: bold;
+    }
+
+    #tab1:checked ~ #content1,
+    #tab2:checked ~ #content2,
+    #tab3:checked ~ #content3,
+    #tab4:checked ~ #content4,
+    #tab5:checked ~ #content5 {
+        display: block;
+    }
+
+    iframe {
+        border: none;
+        width: 100%;
+        height: 600px;
+        margin-top: 2rem;
+        border-radius: 10px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>台中熱門景點介紹</h1>
+    <p>透過資訊統整性高的系統，一覽無遺的介紹臺中好去處</p>
+</header>
+
+<div class="container">
+
+    <!-- Tabs 選單 -->
+    <div class="tabs">
+        <input type="radio" name="tabs" id="tab1" checked>
+        <label for="tab1">國立臺灣美術館</label>
+
+        <input type="radio" name="tabs" id="tab2">
+        <label for="tab2">道禾六藝文化館</label>
+
+        <input type="radio" name="tabs" id="tab3">
+        <label for="tab3">國家漫畫博物館</label>
+
+        <input type="radio" name="tabs" id="tab4">
+        <label for="tab4">臺中綠美圖</label>
+
+        <input type="radio" name="tabs" id="tab5">
+        <label for="tab5">分子藥局</label>
+
+        <!-- Content -->
+        <div id="content1" class="tab-content">
+            <h2>國立臺灣美術館</h2>
+            <p>
+                國立台灣美術館是臺灣唯一的國家級美術館，坐落於台中市中心，是藝術愛好者不可錯過的文化地標。館內擁有寬敞的大型室內展廳，定期展出當代藝術作品、多媒體影像以及互動裝置，呈現豐富多元的藝術面貌。美術館外則設有開放式雕塑公園，綠意盎然，雕塑作品與自然景觀相互輝映，提供遊客休憩與散步的理想空間。此外，館內還特別設計兒童美育區，讓孩子們可以透過互動與創作體驗藝術的樂趣。無論是當地居民還是外地遊客，都能在這裡感受到藝術與生活的完美結合，是全齡皆宜的文化休閒聖地。
+            </p>
+        </div>
+
+        <div id="content2" class="tab-content">
+            <h2>道禾六藝文化館</h2>
+            <p>
+                道禾六藝文化館由日治時期的「台中刑務所演武場」改建而成，是一座兼具武道與文化特色的歷史場館。館內保留了典型的日式木造建築，木梁、木柱與傳統屋瓦展現濃厚的歷史韻味，讓人彷彿穿越時光回到過去的武道場景。除了欣賞建築之美，遊客還可以親身體驗劍道、茶道等傳統文化活動，或在假日市集上探索手作小物與在地特色商品。道禾六藝文化館將歷史建築、文化體驗與休閒活動巧妙結合，不僅適合文化愛好者參觀，也非常適合家庭與旅客深度體驗台中的歷史與文化魅力。
+            </p>
+        </div>
+
+        <div id="content3" class="tab-content">
+            <h2>國家漫畫博物館</h2>
+            <p>
+                國家漫畫博物館位於台中，正在活化利用歷史老建築，打造出一個充滿創意與文化氣息的漫畫園區。博物館以臺灣漫畫發展為核心，完整呈現本土漫畫的歷史脈絡與創作魅力。園區內除了展示經典漫畫作品，還設有互動展覽、漫畫創作體驗區，讓參觀者能親身感受漫畫創作的樂趣。此外，博物館在歷史空間再利用上也別具巧思，將老建築的特色與現代設計元素結合，呈現新舊交融的美感。作為台中新興的文化亮點，國家漫畫博物館不僅吸引漫畫迷，也成為親子與文青們探索藝術與文化的熱門去處。
+            </p>
+        </div>
+
+        <div id="content4" class="tab-content">
+            <h2>臺中綠美圖</h2>
+            <p>
+                臺中綠美圖由世界知名的普立茲克建築獎團隊 SANAA 設計，是一座將美術館與圖書館巧妙結合的創新文化空間。建築以透明、流動的線條呈現，如同一片漂浮於綠地上的現代藝術品，與周圍的自然環境完美融合。無論是喜歡安靜閱讀、悠閒散步，還是欣賞當代藝術作品的訪客，都能在這裡找到理想的空間。綠美圖內部充滿光影變化，每個角落都設計得適合與自然光互動，讓人在閱讀與藝術欣賞中感受舒適與靈感。這裡不僅是知識與文化的殿堂，也是台中最適合放鬆、打卡與拍照的地標之一。
+            </p>
+        </div>
+
+        <div id="content5" class="tab-content">
+            <h2>分子藥局</h2>
+            <p>
+                臺中的分子藥局以巴洛克風格打造，外觀華麗典雅，充滿藝術感，每一個細節都精緻考究。進入藥局後，你不僅可以找到各種健康產品，還能享受到獨特的空間氛圍：高挑的天花板、雕花裝飾、精緻的燈具，讓人彷彿走進歐洲古典宮殿。這裡更融合了咖啡文化與生活美學，你可以一邊品嚐香濃咖啡，一邊欣賞店內的設計擺設，感受生活與美學的結合。由於其獨特的風格與舒適氛圍，分子藥局成為台中最受歡迎的打卡景點之一，不論是喜歡拍照的旅客，還是熱愛設計與美學的人，都會被這裡的魅力所吸引。
+            </p>
+        </div>
+
+    </div>
+
+    <!-- StoryMap Iframe -->
+    <h2 style="margin-top:3rem;">台中景點 StoryMap</h2>
+    <iframe src="https://uploads.knightlab.com/storymapjs/15f51f11b5ffdbfa2915f470493dcc7e/tai-zhong-re-men-jing-dian/index.html"></iframe>
+    <content>
+        <br>
+        <br>
+        <br>
+        靜宜大學 大傳三A 黃葦倩製作
+    </content>
+</div>
+
+</body>
+</html>
